@@ -6,9 +6,13 @@
 
 **A field guide for the choices that shape what you can do next.**
 
+<h3><a href="https://sver0411.github.io/OpportunityHandbook/">Start reading →</a></h3>
+
+<p>Free · No sign-up · Works on mobile</p>
+
 Before university, during university, and the transition out: understand the routes before you commit to one. Post-graduation material (career growth, promotion, career change, starting again) is kept as an extension.
 
-[Read the handbook (Chinese)](https://sver0411.github.io/OpportunityHandbook/) · [Browse by situation (Chinese)](https://sver0411.github.io/OpportunityHandbook/#/browse) · [Meet OpportunityRadar](https://github.com/Sver0411/OpportunityRadar/blob/main/README.en.md)
+[Browse by situation (Chinese)](https://sver0411.github.io/OpportunityHandbook/#/browse) · [Meet OpportunityRadar](https://github.com/Sver0411/OpportunityRadar/blob/main/README.en.md)
 
 </div>
 
