@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="76" viewBox="0 0 360 76" role="img" aria-labelledby="title">
+  <title id="title">开始阅读</title>
+  <rect x="0" y="0" width="360" height="76" rx="16" fill="#2F6F4E"/>
+  <rect x="1" y="1" width="358" height="74" rx="15" fill="none" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="180" y="39" text-anchor="middle" dominant-baseline="central"
+        font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+        font-size="27" font-weight="600" letter-spacing="1" fill="#FFFFFF">开始阅读 →</text>
+</svg>

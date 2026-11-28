@@ -6,7 +6,7 @@
 
 **不是替你规划一条标准人生，而是让你看清：世界上到底有哪些路。**
 
-<h3><a href="https://sver0411.github.io/OpportunityHandbook/">开始阅读 →</a></h3>
+<p><a href="https://sver0411.github.io/OpportunityHandbook/"><img src="assets/button-read.svg" alt="开始阅读：打开在线阅读页" width="320"></a></p>
 
 <p>免费 · 无需注册 · 手机可看</p>
 
@@ -247,6 +247,8 @@
 | **身体与心理** | 长期投入的前提：节奏、什么时候找专业人士、就医与医保 | [`book/17-身体与心理的可持续性.md`](book/17-身体与心理的可持续性.md) |
 
 在线阅读页还可以按人生阶段、方向、预期成果、投入大小和证据类型筛选。你可以查“本科阶段 + 想留下作品 + 低投入”，也可以查“工作三到五年 + 准备转行 + 能接受短期降薪”。
+
+<p align="center"><a href="https://sver0411.github.io/OpportunityHandbook/"><img src="assets/button-read.svg" alt="开始阅读：打开在线阅读页" width="300"></a></p>
 
 ## 为什么没有直接让 AI 给答案
 

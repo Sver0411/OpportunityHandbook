@@ -6,7 +6,7 @@
 
 **A field guide for the choices that shape what you can do next.**
 
-<h3><a href="https://sver0411.github.io/OpportunityHandbook/">Start reading →</a></h3>
+<p><a href="https://sver0411.github.io/OpportunityHandbook/"><img src="assets/button-read-en.svg" alt="Start reading: open the online reader" width="320"></a></p>
 
 <p>Free · No sign-up · Works on mobile</p>
 
@@ -75,6 +75,8 @@ You do not need to read the book from beginning to end. These entry points lead 
 | “Can I change direction after 40?” | [Planning work after 40](https://sver0411.github.io/OpportunityHandbook/pages/career-after-40/) |
 
 The [online reader](https://sver0411.github.io/OpportunityHandbook/) also lets you browse by life stage, direction, effort, expected outcome, and evidence type. Alongside the main chapters, the repository includes [timelines](docs/timelines), [decision tools](docs/tools), and [focused guides](docs/manuals) on research, competitions, open source, funding, and more.
+
+<p align="center"><a href="https://sver0411.github.io/OpportunityHandbook/"><img src="assets/button-read-en.svg" alt="Start reading: open the online reader" width="300"></a></p>
 
 ## Two projects, two moments in the same decision
 
