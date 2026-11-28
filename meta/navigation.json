@@ -1850,12 +1850,20 @@
               "nav_id": "04-04-07"
             },
             {
+              "title": "期刊分区与影响因子怎么看",
+              "target": {
+                "type": "entry",
+                "entry_id": "research-venue-tiers"
+              },
+              "nav_id": "04-04-08"
+            },
+            {
               "title": "学术会议",
               "target": {
                 "type": "entry",
                 "entry_id": "research-conference"
               },
-              "nav_id": "04-04-08"
+              "nav_id": "04-04-09"
             },
             {
               "title": "科研推荐信怎么写",
@@ -1863,7 +1871,7 @@
                 "type": "entry",
                 "entry_id": "research-recommendation-letter"
               },
-              "nav_id": "04-04-09"
+              "nav_id": "04-04-10"
             }
           ],
           "target": {
@@ -4250,13 +4258,22 @@
               "nav_id": "10-02-12"
             },
             {
+              "title": "期刊与会议分级：SCI、分区与影响因子",
+              "target": {
+                "type": "doc",
+                "location": "docs/research/期刊与会议分级",
+                "anchor": ""
+              },
+              "nav_id": "10-02-13"
+            },
+            {
               "title": "联系导师与套磁",
               "target": {
                 "type": "doc",
                 "location": "docs/research/联系导师与套磁",
                 "anchor": ""
               },
-              "nav_id": "10-02-13"
+              "nav_id": "10-02-14"
             }
           ],
           "nav_id": "10-02"

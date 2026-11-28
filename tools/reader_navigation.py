@@ -218,6 +218,7 @@ OVERRIDES = {
     "work-study-again": "continuing", "work-postgrad": "continuing",
     "research-choosing-a-lab": "supervisor", "research-literature-reading": "literature",
     "research-writing-and-submission": "publishing", "research-recommendation-letter": "publishing",
+    "research-venue-tiers": "publishing",
     "work-grad-school-after-work": "continuing",
     "choose-highschool-subjects": "gaokao-tracks",
     "gaokao-channels-overview": "gaokao-tracks",
@@ -247,6 +248,7 @@ OVERRIDES = {
 DOC_TASKS = {
     "docs/research/联系导师与套磁": "supervisor",
     "docs/research/文献阅读与综述": "literature", "docs/research/论文写作与投稿": "publishing",
+    "docs/research/期刊与会议分级": "publishing",
     "docs/research-deep/研究问题的提出": "literature", "docs/research-deep/论文精读方法": "literature",
     "docs/research-deep/同行评审与回复": "publishing",
     "docs/funding/全额资助与资金包": "funding", "docs/learning/用AI学习与工作": "digital",
