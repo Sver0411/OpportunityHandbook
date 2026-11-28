@@ -1866,12 +1866,20 @@
               "nav_id": "04-04-09"
             },
             {
+              "title": "论文算不算发表，署名怎么算",
+              "target": {
+                "type": "entry",
+                "entry_id": "research-publication-credit"
+              },
+              "nav_id": "04-04-10"
+            },
+            {
               "title": "科研推荐信怎么写",
               "target": {
                 "type": "entry",
                 "entry_id": "research-recommendation-letter"
               },
-              "nav_id": "04-04-10"
+              "nav_id": "04-04-11"
             }
           ],
           "target": {
@@ -4267,13 +4275,22 @@
               "nav_id": "10-02-13"
             },
             {
+              "title": "版面费与开放获取：钱、版权与能不能公开",
+              "target": {
+                "type": "doc",
+                "location": "docs/research/版面费与开放获取",
+                "anchor": ""
+              },
+              "nav_id": "10-02-14"
+            },
+            {
               "title": "联系导师与套磁",
               "target": {
                 "type": "doc",
                 "location": "docs/research/联系导师与套磁",
                 "anchor": ""
               },
-              "nav_id": "10-02-14"
+              "nav_id": "10-02-15"
             }
           ],
           "nav_id": "10-02"

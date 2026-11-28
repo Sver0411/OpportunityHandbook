@@ -239,6 +239,7 @@ TREE = """
     论文写作 @e:research-writing-and-submission
     期刊分区与影响因子怎么看 @e:research-venue-tiers
     学术会议 @n:research-conference
+    论文算不算发表，署名怎么算 @e:research-publication-credit
     科研推荐信怎么写 @n:research-recommendation-letter
   读研期间怎么用这两年 @d:book/04-升学、就业还是出国
     读研这两年怎么用 @e:master-use-two-years
@@ -522,6 +523,7 @@ TREE = """
     文献阅读与综述 @d:docs/research/文献阅读与综述
     论文写作与投稿 @d:docs/research/论文写作与投稿
     期刊与会议分级：SCI、分区与影响因子 @d:docs/research/期刊与会议分级
+    版面费与开放获取：钱、版权与能不能公开 @d:docs/research/版面费与开放获取
     联系导师与套磁 @d:docs/research/联系导师与套磁
   竞赛 @d:book/10-专题手册#竞赛
     竞赛手册 @d:docs/manuals/竞赛手册

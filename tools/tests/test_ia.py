@@ -49,8 +49,10 @@ NATURALIZED = [
 # 并在 04 章新增条目 overseas-during-study（留学在读期间怎么用）。
 # 2026-11-28：04 章新增条目 research-venue-tiers（期刊分区与影响因子怎么看），
 # 配套专题页 docs/research/期刊与会议分级。
-BASELINE_ENTRIES = 491
-BASELINE_COMPLETE = 433
+# 2026-11-28（同日第二批）：新增条目 research-publication-credit（论文算不算发表，
+# 署名怎么算）与专题页 docs/research/版面费与开放获取。
+BASELINE_ENTRIES = 492
+BASELINE_COMPLETE = 434
 
 
 def setUpModule() -> None:
