@@ -399,7 +399,7 @@ TREE = """
   建立行业关系
     Networking：怎么建立能用得上的关系 @e:community-networking
     专业社群 @n:community-professional-group
-    Mentor：怎么找到、怎么用好 @n:work-mentor-role
+    当 Mentor：怎么带人不越界 @n:work-mentor-role
     组织者：把一场活动从想法办到落地 @n:community-organizer
     讲者：把做过的事讲成别人能用的内容 @n:community-speaker
     评审：怎么给别人的工作提意见 @n:community-reviewer
@@ -452,11 +452,13 @@ TREE = """
     Bridge：转行用的过渡岗位 @e:career-bridge-opportunity
     Side Project：为转行做的项目 @n:switch-side-project
     降薪转行 @e:career-pay-cut-transition
+    职业中断后重新进入职场 @n:career-break-return
+    第二职业 @n:second-career
   转行期的钱与关系 @d:book/08-晋升、跳槽还是转行
     转行期的钱怎么安排 @e:career-change-cashflow
     转行时怎么重建行业关系 @e:career-change-network
   照护与职业节奏 @d:book/08-晋升、跳槽还是转行
-    成为被依赖的人之后 @e:care-family-role
+    照护责任怎么和职业安排共存 @e:care-family-role
     父母生病时的决策与分工 @e:care-elder-medical
   再次进入教育体系
     工作后读硕士 @n:edu-master-after-work
@@ -468,6 +470,7 @@ TREE = """
     30 岁前后这三年怎么布局 @e:career-thirties-layout
     40 岁以后怎么规划工作 @e:career-after-40
     中年重新开始前先算什么 @e:career-midlife-reset
+    再次不知道方向时怎么办 @n:direction-again
 
 09 自由职业、副业与创业
   自由职业
@@ -495,9 +498,6 @@ TREE = """
     加速器：股权与条款怎么看 @n:startup-accelerator
     融资 @e:startup-funding
     副业转主业 @e:side-project-to-main-business
-    职业中断后重新进入职场 @n:career-break-return
-    第二职业 @n:second-career
-    再次不知道方向时怎么办 @n:direction-again
 
 10 专题手册
   升学与申请 @d:book/10-专题手册#升学与申请
