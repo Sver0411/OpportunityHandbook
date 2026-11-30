@@ -55,17 +55,20 @@ jobs:
           test -f site/sitemap.xml
           test -f site/robots.txt
           test -f "site/content/book/02-在学校里先把基础打好.html"
-          test -f "site/content/book/10-专题手册.html"
-          test -f "site/content/book/11-路径时间线.html"
-          test -f "site/content/book/12-工具与模板.html"
-          test -f "site/content/book/13-完整案例.html"
-          test -f "site/content/book/14-操作手册.html"
-          test -f "site/content/book/15-避坑.html"
           test -f "site/content/docs/manuals/科研手册.html"
           test -f "site/content/docs/countries/日本.html"
           test -f "site/content/docs/tools/Offer对比表.html"
           test -f "site/pages/research-undergrad-start/index.html"
           test -f "site/pages/offer-comparison/index.html"
+          # 章节页按导航自动推导，避免改章名/章号后这里忘记同步
+          python3 - <<'PYEOF'
+          import json, pathlib
+          items = json.loads(pathlib.Path("meta/navigation.json").read_text())["items"]
+          missing = [n["title"] for n in items
+                     if not pathlib.Path("site/content", n["target"]["location"] + ".html").exists()]
+          assert not missing, f"缺少章节页：{missing}"
+          print("章节页齐全：", len(items))
+          PYEOF
           # 原始来源目录保持 Canonical IA；网页使用独立的读者目录
           python3 - <<'PYEOF'
           import json, pathlib
