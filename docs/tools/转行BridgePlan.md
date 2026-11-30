@@ -3,7 +3,7 @@ id: doc-tools-bridgeplan
 title: 转行 Bridge Plan
 type: doc
 order: 9
-section: 12 工具与模板
+section: 15 工具与模板
 section_order: 120
 subsection: 工具与模板
 sub_order: 9

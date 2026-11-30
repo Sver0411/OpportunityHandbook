@@ -3,7 +3,7 @@ id: depth-guide-fde
 title: Forward Deployed Engineer（FDE）
 type: doc
 order: 1013
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 职业指南
 sub_order: 13

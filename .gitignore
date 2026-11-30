@@ -25,3 +25,6 @@ Thumbs.db
 
 # 工作区数据（本地会话/记忆，不随仓库发布）
 .workbuddy/
+
+# 书籍 PDF 构建产物
+build/

@@ -3,7 +3,7 @@ id: depth-tool-项目设计Canvas
 title: 项目设计 Canvas
 type: doc
 order: 802
-section: 12 工具与模板
+section: 15 工具与模板
 section_order: 120
 subsection: 工具与模板
 sub_order: 2

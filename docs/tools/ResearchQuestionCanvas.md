@@ -3,7 +3,7 @@ id: depth-tool-ResearchQuestionCanvas
 title: Research Question Canvas
 type: doc
 order: 818
-section: 12 工具与模板
+section: 15 工具与模板
 section_order: 120
 subsection: 工具与模板
 sub_order: 18

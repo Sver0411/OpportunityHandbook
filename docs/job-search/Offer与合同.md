@@ -3,7 +3,7 @@ id: depth-job-Offer与合同
 title: Offer、薪酬结构与劳动合同
 type: doc
 order: 407
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 深度教程 · 求职训练
 sub_order: 7

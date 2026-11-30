@@ -3,7 +3,7 @@ id: depth-tool-PR检查表
 title: PR 检查表
 type: doc
 order: 815
-section: 12 工具与模板
+section: 15 工具与模板
 section_order: 120
 subsection: 工具与模板
 sub_order: 15

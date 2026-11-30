@@ -22,7 +22,7 @@
 
 真要参赛，这五篇按顺序用：[组队与分工](#/doc/docs/competition-playbooks/组队与分工)、[读规则与评分函数](#/doc/docs/competition-playbooks/读规则与评分函数)（**先算清评分函数，再决定做什么**）、[赛期时间分配与版本管理](#/doc/docs/competition-playbooks/时间分配与版本管理)、[Demo、路演与答辩](#/doc/docs/competition-playbooks/Demo与路演答辩)、[赛后整理与复用](#/doc/docs/competition-playbooks/赛后整理)。专题页有[学科竞赛](#/doc/docs/competitions/学科竞赛)、[数据与 AI 竞赛](#/doc/docs/competitions/数据与AI竞赛)、[商业与创业竞赛](#/doc/docs/competitions/商业与创业竞赛)、[Hackathon 与 Game Jam](#/doc/docs/competitions/Hackathon与GameJam)。总览在[竞赛手册](#/doc/docs/manuals/竞赛手册)，完整流程见 [Playbook：第一次参加 Hackathon](#/doc/docs/playbooks/第一次参加 Hackathon)，转化案例见[把一次竞赛变成作品集与简历素材](#/doc/docs/cases/从竞赛到作品集)。
 
-**核实比赛本身**：国内面向学生的全国性竞赛有官方名单可查，赛事白名单以教育部公布为准（https://www.moe.gov.cn/）；收费就能拿奖、或要求缴费才能「参赛」「晋级」的，先看[竞赛避坑](#/doc/book/15-避坑/trap-paid-competitions)。
+**核实比赛本身**：国内面向学生的全国性竞赛有官方名单可查，赛事白名单以教育部公布为准（https://www.moe.gov.cn/）；收费就能拿奖、或要求缴费才能「参赛」「晋级」的，先看[竞赛避坑](#/doc/book/12-避坑/trap-paid-competitions)。
 
 ## 完成开源贡献
 

@@ -3,7 +3,7 @@ id: tool-offer-comparison-table
 title: Offer 对比表
 type: doc
 order: 1
-section: 12 工具与模板
+section: 15 工具与模板
 section_order: 120
 subsection: 工具与模板
 sub_order: 2

@@ -125,17 +125,17 @@ GROUP_TASKS = {
            "转行期的钱与关系": "change", "照护与职业节奏": "care",
            "再次进入教育体系": "continuing", "职业中段与年龄": "change"},
     "09": {"自由职业": "delivery", "副业": "independent-start", "创业": "customers"},
-    "10": {"升学与申请": "overseas-study", "科研": "experiments", "竞赛": "competitions",
+    "13": {"升学与申请": "overseas-study", "科研": "experiments", "竞赛": "competitions",
            "项目与作品": "projects", "开源": "opensource", "学习与数字生活": "skills",
            "求职": "applications", "职业成长": "ownership", "人脉与社群": "network",
            "证书与语言考试": "certificates", "创业与自由职业": "customers",
            "权益与制度": "rights", "参考与来源": "references"},
-    "15": {"升学与留学": "graduate", "求职与实习": "applications",
+    "12": {"升学与留学": "graduate", "求职与实习": "applications",
            "科研、竞赛与证书": "competitions", "项目、创业与副业": "projects",
            "信息差与话术": "explore", "钱、健康与法律": "rights"},
-    "16": {"拿到钱的第一年": "money", "社保、公积金与税": "insurance", "保险与风险": "insurance",
+    "10": {"拿到钱的第一年": "money", "社保、公积金与税": "insurance", "保险与风险": "insurance",
            "家庭与共同财务": "care"},
-    "17": "wellbeing",
+    "11": "wellbeing",
     "18": "content-map",
 }
 
@@ -306,20 +306,20 @@ def build(index, root=None):
         record = records.get(route, {})
         title = leaf["label"]
         destination = None
-        if chapter == "10" and group.startswith("国家与地区"):
+        if chapter == "13" and group.startswith("国家与地区"):
             destination = "place-" + hashlib.sha1(title.encode()).hexdigest()[:10]
             if destination not in by_id:
                 child = node(destination, title)
                 by_id[destination] = child
                 by_id["places"]["children"].append(child)
-        elif chapter == "10" and group.startswith("行业与职业"):
+        elif chapter == "13" and group.startswith("行业与职业"):
             destination = "atlas-" + hashlib.sha1(route.encode()).hexdigest()[:10]
             child = node(destination, title)
             by_id[destination] = child
             by_id["industries" if "行业概览" in group else "occupations"]["children"].append(child)
-        elif chapter in {"11", "12", "13", "14"}:
+        elif chapter in {"14", "15", "16", "17"}:
             destination = RESOURCE_TASKS.get(title.replace("「", "“").replace("」", "”")) or RESOURCE_TASKS.get(record.get("title", ""))
-        elif chapter == "15":
+        elif chapter == "12":
             # 按条目 id 归属：同一组里的坑指向的任务不同（科研→发表、理财→钱、体检→健康）。
             destination = {"trap-guaranteed-admission": "overseas-study",
                            "trap-fake-internships-and-paid-research": "internships",
@@ -334,7 +334,7 @@ def build(index, root=None):
                            "trap-money-course": "money",
                            "trap-checkup-upsell": "wellbeing",
                            "trap-paid-legal-service": "rights"}.get(record.get("id")) \
-                or (GROUP_TASKS["15"].get(group) if isinstance(GROUP_TASKS["15"], dict) else None)
+                or (GROUP_TASKS["12"].get(group) if isinstance(GROUP_TASKS["12"], dict) else None)
         else:
             mapping = GROUP_TASKS.get(chapter)
             destination = mapping if isinstance(mapping, str) else (mapping or {}).get(group)
@@ -353,10 +353,10 @@ def build(index, root=None):
                 raise ValueError("Reader navigation: conflicting ownership: " + route)
             return
         owners[route] = destination
-        role = {"10": "guide", "11": "timeline", "12": "tool", "13": "case", "14": "steps", "15": "risk"}.get(chapter, "understand")
+        role = {"13": "guide", "14": "timeline", "15": "tool", "16": "case", "17": "steps", "12": "risk"}.get(chapter, "understand")
         summary = record.get("summary") or ""
         display_title = record.get("title") or title
-        if chapter == "10" and group.startswith("国家与地区"):
+        if chapter == "13" and group.startswith("国家与地区"):
             display_title += " · " + ("制度与概念" if "制度与概念" in group else "申请与操作")
         ref = {"title": display_title, "route": route,
                "id": record.get("id") or route, "role": role,
@@ -385,9 +385,11 @@ def build(index, root=None):
         n["count"] = len(n["refs"]) + sum(child.get("count", 0) for child in n["children"])
         if n["refs"]:
             preferred = OVERVIEW_DOCS.get(n["id"])
-            first = next((ref for ref in n["refs"] if ref["location"] == preferred), n["refs"][0])
-            # Existing book group pages already contain their overview and body.
-            n["overview"] = "#/doc/" + first["location"] if first["role"] == "understand" and first["location"] else first["route"]
+            first = next((ref for ref in n["refs"] if ref["location"] == preferred), None) \
+                or next((ref for ref in n["refs"] if ref["role"] == "understand" and ref["location"]), None)
+            # 只有存在可打开的文档页时才给 overview；纯条目分组交给 #/guide/<id> 导语页。
+            if first:
+                n["overview"] = "#/doc/" + first["location"]
     def count(n):
         n["count"] = len(n["refs"]) + sum(count(c) for c in n["children"])
         return n["count"]

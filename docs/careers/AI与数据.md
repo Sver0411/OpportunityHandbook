@@ -3,7 +3,7 @@ id: doc-career-ai-data
 title: AI 与数据
 type: doc
 order: 2
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 行业与职业
 sub_order: 2
@@ -90,7 +90,7 @@ last_verified: 2026-09-22
 
 ## 相关
 
-- [行业与职业（专章）](../../book/10-专题手册.md) —— 这一领域的入口
+- [行业与职业（专章）](../../book/13-专题手册.md) —— 这一领域的入口
 - [技术与工程](技术与工程.md) —— 同领域另一篇
 - [技能型职业](技能型职业.md) —— 同领域另一篇
 - [本科四年](../timelines/本科四年.md) —— 这条线上的时间安排

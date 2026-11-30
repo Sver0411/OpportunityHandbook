@@ -386,7 +386,7 @@ stages: [new_grad, work_1_3]
 ```
 
 先算「到手」：扣掉社保、公积金与个税之后再分配，顺序是应急金 → 房租与固定支出 → 可变支出 → 结余。不要把年终奖算进月度可支配收入，也不要按「月薪」做预算。
-见 [第一个月的工资怎么分配](../book/16-钱与生活基本盘.md#money-first-salary-split) 与 [应急金该留多少](../book/16-钱与生活基本盘.md#money-emergency-fund)。
+见 [第一个月的工资怎么分配](../book/10-钱与生活基本盘.md#money-first-salary-split) 与 [应急金该留多少](../book/10-钱与生活基本盘.md#money-emergency-fund)。
 
 ### 社保和公积金到底有什么用？
 
@@ -401,7 +401,7 @@ stages: [new_grad, work_1_3, work_3_5]
 ```
 
 社保是养老、医疗、失业、工伤、生育五件事的合并缴纳；公积金是你的强制储蓄加贷款资格。真正容易卡住的是**连续缴纳**（落户、购房、医保待遇），不是总额——换工作时先问清下家的起缴月份。
-见 [社保到底保什么](../book/16-钱与生活基本盘.md#money-social-insurance) 与 [公积金怎么用](../book/16-钱与生活基本盘.md#money-housing-fund)。
+见 [社保到底保什么](../book/10-钱与生活基本盘.md#money-social-insurance) 与 [公积金怎么用](../book/10-钱与生活基本盘.md#money-housing-fund)。
 
 ### 状态持续不好，什么时候该找专业帮助？
 
@@ -416,7 +416,7 @@ stages: [undergraduate, new_grad, work_1_3, work_3_5]
 ```
 
 两条判断线：症状持续两周以上，且已经影响睡眠、吃饭或上课上班；出现自伤念头不必等两周。渠道按可得性排序：校内心理中心 → 单位 EAP → 医院精神科 → 社会咨询机构。
-见 [情绪持续不好时找谁](../book/17-身体与心理的可持续性.md#health-mental-support) 与 [什么时候该去看医生](../book/17-身体与心理的可持续性.md#health-when-to-see-doctor)。
+见 [情绪持续不好时找谁](../book/11-身体与心理的可持续性.md#health-mental-support) 与 [什么时候该去看医生](../book/11-身体与心理的可持续性.md#health-when-to-see-doctor)。
 
 ### 被欠薪或被违法辞退怎么办？
 
@@ -671,7 +671,7 @@ stages: [new_grad, work_1_3, work_3_5, senior]
 ```
 
 照护者的耗竭有可观察的信号（反复内疚、放弃运动与社交、自己的检查一拖再拖）。出现两项以上持续两周，就该调整分工，而不是再咬咬牙。
-见 [照顾家人的同时怎么不把自己搭进去](../book/17-身体与心理的可持续性.md#health-caregiver-load)。
+见 [照顾家人的同时怎么不把自己搭进去](../book/11-身体与心理的可持续性.md#health-caregiver-load)。
 
 ### 租房的钱要怎么算清楚？
 
@@ -686,7 +686,7 @@ stages: [new_grad, work_1_3, work_3_5]
 ```
 
 第一次租房最容易只盯月租。把集中支出单独准备（不要混进应急金），合同里写清押金退还、涨租与维修责任，并避开「先交定金再看房」与租金贷这类安排。
-见 [租房的钱怎么算清楚](../book/16-钱与生活基本盘.md#money-rent-and-deposit)。
+见 [租房的钱怎么算清楚](../book/10-钱与生活基本盘.md#money-rent-and-deposit)。
 
 ### 刚被录取，入学前要准备什么？
 

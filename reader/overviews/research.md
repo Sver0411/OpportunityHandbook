@@ -34,4 +34,4 @@
 
 投出去之后：[Peer Review 与 Rebuttal](#/doc/docs/research-deep/同行评审与回复) 讲怎么对待审稿意见（**审稿人说得对就改，说得不对就用证据回应，不要情绪化**），[学术会议](#/doc/book/04-升学、就业还是出国/research-conference) 讲投稿与参会的实际安排，[科研推荐信怎么写](#/doc/book/04-升学、就业还是出国/research-recommendation-letter) 是这一阶段最常被需要的材料之一。
 
-选刊要小心：[科研](#/doc/book/15-避坑/trap-predatory-journals) 讲怎么识别掠夺性期刊——**收到主动约稿邮件、审稿周期异常短、要求缴纳高额版面费的，先核实再投**。
+选刊要小心：[科研](#/doc/book/12-避坑/trap-predatory-journals) 讲怎么识别掠夺性期刊——**收到主动约稿邮件、审稿周期异常短、要求缴纳高额版面费的，先核实再投**。

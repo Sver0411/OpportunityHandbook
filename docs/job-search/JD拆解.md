@@ -3,7 +3,7 @@ id: depth-job-JD拆解
 title: 一份 JD 到底怎么拆
 type: doc
 order: 401
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 深度教程 · 求职训练
 sub_order: 1

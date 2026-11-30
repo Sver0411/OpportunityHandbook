@@ -3,7 +3,7 @@ id: doc-learning-ai-boundaries
 title: AI 辅助的边界
 type: doc
 order: 844
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 学习与数字生活
 sub_order: 18

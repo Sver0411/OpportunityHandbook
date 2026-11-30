@@ -44,7 +44,7 @@
 
 转行期的两个薄弱点：[转行期的钱怎么安排](#/doc/book/08-晋升、跳槽还是转行/career-change-cashflow) 与[转行时怎么重建行业关系](#/doc/book/08-晋升、跳槽还是转行/career-change-network)。用 [转行现金流表](#/doc/docs/tools/转行现金流表) 算清能支撑多久，用 [转行 Bridge Plan](#/doc/docs/tools/转行BridgePlan) 拆动作，节奏见[转行时间线](#/doc/docs/timelines/转行时间线)，完整样本见 [Case：第一次转行](#/doc/docs/cases/第一次转行)。
 
-年龄与中断不是终点：[40 岁以后怎么规划工作](#/doc/book/08-晋升、跳槽还是转行/career-after-40)、[中年重新开始前先算什么](#/doc/book/08-晋升、跳槽还是转行/career-midlife-reset)、[职业中断后重新进入职场](#/doc/book/09-自由职业、副业与创业/career-break-return)、[第二职业](#/doc/book/09-自由职业、副业与创业/second-career)。
+年龄与中断不是终点：[40 岁以后怎么规划工作](#/doc/book/08-晋升、跳槽还是转行/career-after-40)、[中年重新开始前先算什么](#/doc/book/08-晋升、跳槽还是转行/career-midlife-reset)、[职业中断后重新进入职场](#/doc/book/08-晋升、跳槽还是转行/career-break-return)、[第二职业](#/doc/book/08-晋升、跳槽还是转行/second-career)。
 
 ## 海外工作
 

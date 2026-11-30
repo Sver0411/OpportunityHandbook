@@ -3,7 +3,7 @@ id: depth-tool-Benchmark记录表
 title: Benchmark 记录表
 type: doc
 order: 804
-section: 12 工具与模板
+section: 15 工具与模板
 section_order: 120
 subsection: 工具与模板
 sub_order: 4

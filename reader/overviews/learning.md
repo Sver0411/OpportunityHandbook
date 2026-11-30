@@ -38,4 +38,4 @@
 
 ## AI 与数字生活
 
-[AI 与数字工具](#/doc/book/02-在学校里先把基础打好/skill-ai-tools) 讲工具能替你做哪些环节，[用 AI 学习与工作](#/doc/docs/learning/用AI学习与工作) 是更细的使用方法。两个容易被忽略的基础项：[设备与文件的整理与备份](#/doc/book/02-在学校里先把基础打好/digital-device-and-files)（丢过一次就知道值）、[个人公开痕迹怎么管理](#/doc/book/02-在学校里先把基础打好/digital-online-identity)（求职时会被搜）。另外，[把 AI 当替身](#/doc/book/15-避坑/trap-ai-shortcut) 讲的是它替你做完之后，你反而没学会的那种情形。
+[AI 与数字工具](#/doc/book/02-在学校里先把基础打好/skill-ai-tools) 讲工具能替你做哪些环节，[用 AI 学习与工作](#/doc/docs/learning/用AI学习与工作) 是更细的使用方法。两个容易被忽略的基础项：[设备与文件的整理与备份](#/doc/book/02-在学校里先把基础打好/digital-device-and-files)（丢过一次就知道值）、[个人公开痕迹怎么管理](#/doc/book/02-在学校里先把基础打好/digital-online-identity)（求职时会被搜）。另外，[把 AI 当替身](#/doc/book/12-避坑/trap-ai-shortcut) 讲的是它替你做完之后，你反而没学会的那种情形。

@@ -3,7 +3,7 @@ id: depth-career-IC与管理路线
 title: IC 还是 Manager：一个完整人物案例
 type: doc
 order: 455
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 深度教程 · 职业成长
 sub_order: 5

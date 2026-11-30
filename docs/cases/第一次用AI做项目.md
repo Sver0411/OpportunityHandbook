@@ -3,8 +3,8 @@ id: depth-case-用AI做项目
 title: Case：第一次用 AI 做项目
 type: doc
 order: 920
-section: 13 完整案例
-section_order: 130
+section: 16 完整案例
+section_order: 100
 subsection: 完整案例
 sub_order: 20
 status: complete

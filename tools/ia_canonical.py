@@ -499,8 +499,67 @@ TREE = """
     融资 @e:startup-funding
     副业转主业 @e:side-project-to-main-business
 
-10 专题手册
-  升学与申请 @d:book/10-专题手册#升学与申请
+10 钱与生活基本盘
+  拿到钱的第一年
+    第一份合同的薪资结构怎么读 @e:money-offer-pay-structure
+    第一个月的工资怎么分配 @e:money-first-salary-split
+    应急金该留多少 @e:money-emergency-fund
+    钱不知道去哪了怎么办 @e:money-spending-audit
+    租房的钱怎么算清楚 @e:money-rent-and-deposit
+  社保、公积金与税
+    社保到底保什么 @e:money-social-insurance
+    公积金怎么用 @e:money-housing-fund
+    个税与专项附加扣除怎么填 @e:money-tax-basics
+  保险与风险
+    该买与不该买的保险 @e:money-insurance-basics
+    负债与征信：先还哪一笔 @e:money-debt-and-credit
+    大额支出怎么决策 @e:money-big-purchase
+  家庭与共同财务
+    给家里的钱怎么安排 @e:money-supporting-family
+    借出去的钱与担保：怎么答应、怎么拒绝 @e:money-lending-and-guarantee
+    两个人一起管钱：共同生活的财务安排 @e:money-couple-finance
+11 身体与心理的可持续性
+  节奏与身体
+    长期高强度怎么不垮 @e:health-sustainable-pace
+    睡眠与久坐：能改的三件事 @e:health-sleep-and-sitting
+    精力怎么分配：一周精力预算 @e:health-energy-budget
+  运动与身体能力
+    怎么把运动变成习惯 @e:health-exercise-habit
+    体测与体育课：毕业与评优的硬条件 @e:health-fitness-test
+    运动损伤与恢复 @e:health-sports-injury
+  心理与求助 @d:book/11-身体与心理的可持续性
+    情绪持续不好时找谁 @e:health-mental-support
+    日常怎么维护心理状态 @e:health-mental-habits
+    第一次咨询或就诊：从预约到判断有没有用 @e:health-therapy-first-time
+  生病与照护自己 @d:book/11-身体与心理的可持续性
+    什么时候该去看医生，而不是再扛一周 @e:health-when-to-see-doctor
+    体检怎么选、医保怎么用 @e:health-checkup-and-insurance
+    长期用药与定期复查怎么安排 @e:health-chronic-care
+    看病的时间与钱怎么安排 @e:health-care-process
+  照护家人 @d:book/11-身体与心理的可持续性
+    照顾家人的同时怎么不把自己搭进去 @e:health-caregiver-load
+12 避坑
+  升学与留学
+    保录取、内部名额与包过 @e:trap-guaranteed-admission
+  求职与实习
+    收费实习与付费科研 @e:trap-fake-internships-and-paid-research
+  科研、竞赛与证书
+    科研 @e:trap-predatory-journals
+    竞赛 @e:trap-paid-competitions
+    证书与培训 @e:trap-certificate-hoarding
+  项目、创业与副业
+    项目与履历 @e:trap-collecting-courses-and-half-projects
+    创业与副业 @n:trap-startup-side-gig
+    把 AI 当替身 @e:trap-ai-shortcut
+  信息差与话术
+    信息差、机会焦虑与从众 @e:trap-information-asymmetry
+    只听得建议、拿不到资源 @e:trap-survivor-advice
+  钱、健康与法律
+    付费理财课与「带你投资」 @e:trap-money-course
+    体检套餐升级与「免费加项」 @e:trap-checkup-upsell
+    付费法律咨询与「包追回」 @e:trap-paid-legal-service
+13 专题手册
+  升学与申请 @d:book/13-专题手册#升学与申请
     选校：从几十个项目到申请列表 @d:docs/admissions/选校与短名单
     推荐信：怎么拿到一封有力的信 @d:docs/admissions/推荐信
     SOP / PS：从空洞到具体 @d:docs/admissions/个人陈述改写
@@ -509,7 +568,7 @@ TREE = """
     奖学金与资助 @d:docs/manuals/奖学金与资助
     全额资助到底怎么找、怎么看、怎么比较 @d:docs/funding/全额资助与资金包
     港澳升学与内地读研 @d:docs/admissions/港澳升学与内地读研
-  科研 @d:book/10-专题手册#科研
+  科研 @d:book/13-专题手册#科研
     科研手册 @d:docs/manuals/科研手册
     如何提出 Research Question @d:docs/research-deep/研究问题的提出
     Baseline 怎么设计 @d:docs/research-deep/Baseline设计
@@ -525,7 +584,7 @@ TREE = """
     期刊与会议分级：SCI、分区与影响因子 @d:docs/research/期刊与会议分级
     版面费与开放获取：钱、版权与能不能公开 @d:docs/research/版面费与开放获取
     联系导师与套磁 @d:docs/research/联系导师与套磁
-  竞赛 @d:book/10-专题手册#竞赛
+  竞赛 @d:book/13-专题手册#竞赛
     竞赛手册 @d:docs/manuals/竞赛手册
     竞赛组队与分工 @d:docs/competition-playbooks/组队与分工
     读规则与评分函数 @d:docs/competition-playbooks/读规则与评分函数
@@ -536,7 +595,7 @@ TREE = """
     数据与 AI 竞赛专题 @d:docs/competitions/数据与AI竞赛
     商业与创业竞赛专题 @d:docs/competitions/商业与创业竞赛
     Hackathon 与 Game Jam @d:docs/competitions/Hackathon与GameJam
-  项目与作品 @d:book/10-专题手册#项目与作品
+  项目与作品 @d:book/13-专题手册#项目与作品
     项目与作品手册 @d:docs/manuals/项目与作品手册
     项目选题与问题定义 @d:docs/projects/选题与问题定义
     从教程 Demo 到真正作品 @d:docs/projects/从教程到作品
@@ -547,7 +606,7 @@ TREE = """
     Demo 怎么做（30 秒 / 2 分钟 / 面试 / 比赛） @d:docs/projects/Demo制作
     项目如何写进简历与面试（5 组 Before / After） @d:docs/projects/项目写进简历
     项目类型专项：什么证据才算做得好 @d:docs/projects/项目类型专项
-  开源 @d:book/10-专题手册#开源
+  开源 @d:book/13-专题手册#开源
     开源手册 @d:docs/manuals/开源手册
     如何读一个大型代码库 @d:docs/open-source/读大型代码库
     Code Review 怎么做（给与被给） @d:docs/open-source/评审与合并
@@ -555,7 +614,7 @@ TREE = """
     第一个 Issue 怎么写 @d:docs/open-source/第一个Issue
     第一次 PR：从发现到合并 @d:docs/open-source/第一个PR
     怎么找 Good First Issue（以及为什么常常找不到） @d:docs/open-source/GoodFirstIssue
-  学习与数字生活 @d:book/10-专题手册#学习与数字生活
+  学习与数字生活 @d:book/13-专题手册#学习与数字生活
     技能学习手册 @d:docs/manuals/技能学习手册
     从零学一项技术（三种类型） @d:docs/learning/从零学一项技术
     如何读官方文档 @d:docs/learning/读官方文档
@@ -565,7 +624,7 @@ TREE = """
     AI 与入门岗位 @d:docs/learning/AI与入门岗位
     AI 辅助的边界 @d:docs/learning/AI辅助的边界
     账号、数据与隐私 @d:docs/learning/账号数据与隐私
-  求职 @d:book/10-专题手册#求职
+  求职 @d:book/13-专题手册#求职
     一份 JD 到底怎么拆 @d:docs/job-search/JD拆解
     简历从差到好（六种背景完整改写） @d:docs/job-search/简历改造
     技术面试全流程 @d:docs/job-search/技术面试
@@ -574,26 +633,26 @@ TREE = """
     求职失败诊断：从 0 回复到 Offer 质量差 @d:docs/job-search/求职漏斗诊断
     Offer、薪酬结构与劳动合同 @d:docs/job-search/Offer与合同
     城市选择与落户 @d:docs/cities/城市选择与落户
-  职业成长 @d:book/10-专题手册#职业成长
+  职业成长 @d:book/13-专题手册#职业成长
     入职前 90 天：建立可信度 @d:docs/career-growth/入职前三个月
     如何真正学会一份工作 @d:docs/career-growth/学会一份工作
     如何获得更大的 scope @d:docs/career-growth/扩大责任范围
     晋升：证据、影响与流程 @d:docs/career-growth/晋升材料
     IC 还是 Manager：一个完整人物案例 @d:docs/career-growth/IC与管理路线
     在职跳槽全流程 @d:docs/career-growth/在职跳槽
-  人脉与社群 @d:book/10-专题手册#人脉与社群
+  人脉与社群 @d:book/13-专题手册#人脉与社群
     社群与行业组织 @d:docs/manuals/社群与行业组织
     怎么联系陌生从业者（含完整对话） @d:docs/networking/联系陌生人
     会议与线下活动：第一次去做什么 @d:docs/networking/会议与线下活动
     关系维护与内推请求 @d:docs/networking/关系维护与内推
     如何给社群做贡献 @d:docs/networking/贡献社群
-  证书与语言考试 @d:book/10-专题手册#证书与语言考试
+  证书与语言考试 @d:book/13-专题手册#证书与语言考试
     证书 @d:docs/manuals/证书
     证书值不值得考：六步判断 @d:docs/certifications/判断体系
     证书类型对照：准入 / 等级 / 行业 / 厂商 / 微证书 @d:docs/certifications/类型对照
     证书考试的准备方式 @d:docs/certifications/考试准备
     语言与考试 @d:docs/manuals/语言与考试
-  创业与自由职业 @d:book/10-专题手册#创业与自由职业
+  创业与自由职业 @d:book/13-专题手册#创业与自由职业
     创业与自由职业 @d:docs/manuals/创业与自由职业
     找问题与用户访谈 @d:docs/entrepreneurship/找问题与用户访谈
     定价与报价 @d:docs/entrepreneurship/定价与报价
@@ -601,7 +660,7 @@ TREE = """
     第一个客户：从发现到复购 @d:docs/entrepreneurship/第一单客户
     现金流、发票与合同边界 @d:docs/entrepreneurship/现金流与合同
     从自由职业到工作室 / 副业到主业 @d:docs/entrepreneurship/从自由职业到工作室
-  国家与地区 · 制度与概念 @d:book/10-专题手册#国家与地区-制度与概念
+  国家与地区 · 制度与概念 @d:book/13-专题手册#国家与地区-制度与概念
     中国大陆 @d:docs/countries/中国大陆
     中国香港 @d:docs/countries/中国香港
     日本 @d:docs/countries/日本
@@ -613,7 +672,7 @@ TREE = """
     欧洲大陆 @d:docs/countries/欧洲大陆
     澳大利亚 @d:docs/countries/澳大利亚
     新西兰 @d:docs/countries/新西兰
-  国家与地区 · 申请与操作 @d:book/10-专题手册#国家与地区-申请与操作
+  国家与地区 · 申请与操作 @d:book/13-专题手册#国家与地区-申请与操作
     中国大陆 @d:docs/country-playbooks/中国大陆
     中国香港 @d:docs/country-playbooks/中国香港
     日本 @d:docs/country-playbooks/日本
@@ -625,7 +684,7 @@ TREE = """
     欧洲大陆 @d:docs/country-playbooks/欧洲大陆
     澳大利亚 @d:docs/country-playbooks/澳大利亚
     新西兰 @d:docs/country-playbooks/新西兰
-  行业与职业 · 行业概览 @d:book/10-专题手册#行业与职业-行业概览
+  行业与职业 · 行业概览 @d:book/13-专题手册#行业与职业-行业概览
     技术与工程 @d:docs/careers/技术与工程
     AI 与数据 @d:docs/careers/AI与数据
     制造 @d:docs/careers/制造
@@ -638,7 +697,7 @@ TREE = """
     科研与高校 @d:docs/careers/科研与高校
     公共服务 @d:docs/careers/公共服务
     技能型职业 @d:docs/careers/技能型职业
-  行业与职业 · 具体岗位怎么干 @d:book/10-专题手册#行业与职业-具体岗位怎么干
+  行业与职业 · 具体岗位怎么干 @d:book/13-专题手册#行业与职业-具体岗位怎么干
     软件工程师 @d:docs/career-guides/软件工程师
     前端工程师 @d:docs/career-guides/前端工程师
     后端工程师 @d:docs/career-guides/后端工程师
@@ -668,7 +727,7 @@ TREE = """
     人力资源（HR） @d:docs/career-guides/人力资源
     销售 @d:docs/career-guides/销售
     运营 @d:docs/career-guides/运营
-  权益与制度 @d:book/10-专题手册#权益与制度
+  权益与制度 @d:book/13-专题手册#权益与制度
     离职、换工作与社保衔接 @d:docs/rights/离职与社保衔接
     劳动合同要看哪些条款 @d:docs/rights/劳动合同要看哪些条款
     被欠薪与劳动仲裁 @d:docs/rights/被欠薪与劳动仲裁
@@ -676,7 +735,7 @@ TREE = """
     工伤与职业伤害怎么处理 @d:docs/rights/工伤与职业伤害
     竞业限制与保密协议 @d:docs/rights/竞业限制与保密协议
     灵活就业与自缴社保 @d:docs/rights/灵活就业与自缴社保
-  参考与来源 @d:book/10-专题手册#参考与来源
+  参考与来源 @d:book/13-专题手册#参考与来源
     术语表 @d:docs/manuals/术语表
     常用官方来源清单 @d:docs/sources/常用官方来源清单
     官方入口速查：你要办的事去哪办 @d:docs/sources/官方入口速查
@@ -685,13 +744,13 @@ TREE = """
     怎么读就业质量报告 @d:docs/sources/怎么读就业质量报告
     怎么读报录比与专业就业率 @d:docs/sources/怎么读报录比
 
-11 路径时间线
-  中学到本科 @d:book/11-路径时间线#中学到本科
+14 路径时间线
+  中学到本科 @d:book/14-路径时间线#中学到本科
     高中毕业后的选择 @d:docs/timelines/高中到大学
     中职升学 @d:docs/timelines/中职升学时间线
     专升本 @d:docs/timelines/专升本时间线
     本科四年 @d:docs/timelines/本科四年
-  升学与考试申请 @d:book/11-路径时间线#升学与考试申请
+  升学与考试申请 @d:book/14-路径时间线#升学与考试申请
     保研 @d:docs/timelines/保研时间线
     考研 @d:docs/timelines/考研时间线
     考公 @d:docs/timelines/考公时间线
@@ -699,38 +758,38 @@ TREE = """
     留学语言考试 @d:docs/timelines/留学语言考试时间线
     四六级 @d:docs/timelines/四六级时间线
     博士申请 @d:docs/timelines/博士申请时间线
-  在读期间 @d:book/11-路径时间线#在读期间
+  在读期间 @d:book/14-路径时间线#在读期间
     硕士阶段 @d:docs/timelines/硕士阶段时间线
     博士阶段 @d:docs/timelines/博士阶段时间线
     海外在读与身份转换 @d:docs/timelines/海外在读与身份转换时间线
-  科研与实习 @d:book/11-路径时间线#科研与实习
+  科研与实习 @d:book/14-路径时间线#科研与实习
     科研入门 @d:docs/timelines/科研入门时间线
     实习准备 @d:docs/timelines/实习准备时间线
-  求职与入职 @d:book/11-路径时间线#求职与入职
+  求职与入职 @d:book/14-路径时间线#求职与入职
     校招 @d:docs/timelines/校招时间线
     银行校招 @d:docs/timelines/银行校招时间线
     国企与央企校招 @d:docs/timelines/国企央企校招时间线
     入职第一年 @d:docs/timelines/入职第一年
-  职业发展与权益 @d:book/11-路径时间线#职业发展与权益
+  职业发展与权益 @d:book/14-路径时间线#职业发展与权益
     在职学历提升 @d:docs/timelines/在职学历提升时间线
     城市选择 @d:docs/timelines/城市选择时间线
     转行 @d:docs/timelines/转行时间线
     海外工作与签证 @d:docs/timelines/海外工作与签证时间线
     离职与纠纷维权 @d:docs/timelines/离职与纠纷维权
-  职业资格与编制 @d:book/11-路径时间线#职业资格与编制
+  职业资格与编制 @d:book/14-路径时间线#职业资格与编制
     教师资格与教师编 @d:docs/timelines/教师资格与教师编时间线
     法考与实习律师 @d:docs/timelines/法考与实习律师时间线
     规培与执业医师 @d:docs/timelines/规培与执业医师时间线
     会计与金融证书 @d:docs/timelines/会计与金融证书路径
 
-12 工具与模板
-  做决定与盘点 @d:book/12-工具与模板#做决定与盘点
+15 工具与模板
+  做决定与盘点 @d:book/15-工具与模板#做决定与盘点
     机会价值判断表 @d:docs/tools/机会价值判断表
     Offer 对比表 @d:docs/tools/Offer对比表
     探索复盘模板 @d:docs/tools/探索复盘模板
     职业资本盘点表 @d:docs/tools/职业资本盘点表
     转行 Bridge Plan @d:docs/tools/转行BridgePlan
-  升学与考试 @d:book/12-工具与模板#升学与考试
+  升学与考试 @d:book/15-工具与模板#升学与考试
     导师筛选表 @d:docs/tools/导师筛选表
     联系导师邮件模板 @d:docs/tools/联系导师邮件模板
     留学选校表 @d:docs/tools/留学选校表
@@ -744,20 +803,20 @@ TREE = """
     在职学历提升进度表 @d:docs/tools/在职学历提升进度表
     职业资格路径对照表 @d:docs/tools/职业资格路径对照表
     目标院校与专业数据核对表 @d:docs/tools/目标院校与专业数据核对表
-  科研 @d:book/12-工具与模板#科研
+  科研 @d:book/15-工具与模板#科研
     Research Question Canvas @d:docs/tools/ResearchQuestionCanvas
     Baseline 与消融设计表 @d:docs/tools/Baseline与消融设计表
     实验记录模板 @d:docs/tools/实验记录模板
     论文精读表（Paper Reading Sheet） @d:docs/tools/论文精读表
     文献地图（Literature Map） @d:docs/tools/文献地图
-  求职 @d:book/12-工具与模板#求职
+  求职 @d:book/15-工具与模板#求职
     岗位筛选表 @d:docs/tools/岗位筛选表
     求职追踪表 @d:docs/tools/求职追踪表
     JD 拆解表 @d:docs/tools/JD拆解表
     面试复盘表 @d:docs/tools/面试复盘表
     求职漏斗诊断表 @d:docs/tools/求职漏斗诊断表
     实习协议核对表 @d:docs/tools/实习协议核对表
-  做项目与工程 @d:book/12-工具与模板#做项目与工程
+  做项目与工程 @d:book/15-工具与模板#做项目与工程
     项目设计 Canvas @d:docs/tools/项目设计Canvas
     项目测试计划模板 @d:docs/tools/项目测试计划
     Benchmark 记录表 @d:docs/tools/Benchmark记录表
@@ -766,25 +825,25 @@ TREE = """
     README 检查表 @d:docs/tools/README检查表
     项目发布检查表 @d:docs/tools/发布检查表
     PR 检查表 @d:docs/tools/PR检查表
-  自由职业与协作 @d:book/12-工具与模板#自由职业与协作
+  自由职业与协作 @d:book/15-工具与模板#自由职业与协作
     客户沟通与需求确认表 @d:docs/tools/客户沟通表
     自由职业报价单模板 @d:docs/tools/自由职业报价单
-  钱、健康与权益 @d:book/12-工具与模板#钱健康与权益
+  钱、健康与权益 @d:book/15-工具与模板#钱健康与权益
     日常账本与月度预算 @d:docs/tools/日常账本与月度预算
     转行现金流表 @d:docs/tools/转行现金流表
     体检项目对照表 @d:docs/tools/体检项目对照表
     精力预算表 @d:docs/tools/精力预算表
     纠纷证据清单 @d:docs/tools/纠纷证据清单
     时间线检查表 @d:docs/tools/时间线检查表
-  规划与作品 @d:book/12-工具与模板#规划与作品
+  规划与作品 @d:book/15-工具与模板#规划与作品
     读博规划表 @d:docs/tools/读博规划表
     职校作品清单 @d:docs/tools/职校作品清单
     毕业与离校清单 @d:docs/tools/毕业与离校清单
     兼职风险检查表 @d:docs/tools/兼职风险检查表
     学籍问题记录表 @d:docs/tools/学籍问题记录表
 
-13 完整案例
-  项目与科研 @d:book/13-完整案例#项目与科研
+16 完整案例
+  项目与科研 @d:book/16-完整案例#项目与科研
     Case：第一次做真正的项目 @d:docs/cases/第一次做真正项目
     Case：本科生第一次进实验室 @d:docs/cases/本科生第一次科研
     Case：从教程项目到工程作品（三种项目） @d:docs/cases/教程项目到工程作品
@@ -792,26 +851,26 @@ TREE = """
     Case：第一次开源贡献 @d:docs/cases/第一次开源贡献
     Case：第一次投稿被拒 @d:docs/cases/第一次投稿被拒
     Case：第一次用 AI 做项目 @d:docs/cases/第一次用AI做项目
-  升学与作品 @d:book/13-完整案例#升学与作品
+  升学与作品 @d:book/16-完整案例#升学与作品
     Case：留学选校从几十个到一份名单 @d:docs/cases/留学选校
     Case：把一次竞赛变成作品集与简历素材 @d:docs/cases/从竞赛到作品集
     Case：第一次在职读本科 @d:docs/cases/第一次在职读本科
-  求职 @d:book/13-完整案例#求职
+  求职 @d:book/16-完整案例#求职
     Case：第一次找技术实习 @d:docs/cases/第一次找技术实习
     Case：第一次在海外找实习 @d:docs/cases/第一次在海外找实习
     Case：第一次考教师编 @d:docs/cases/第一次考教师编
     Case：两个 Offer 怎么选 @d:docs/cases/两个Offer怎么选
     Case：第一次面试失败之后 @d:docs/cases/第一次面试失败
-  工作、钱与权益 @d:book/13-完整案例#工作钱与权益
+  工作、钱与权益 @d:book/16-完整案例#工作钱与权益
     Case：第一次转行 @d:docs/cases/第一次转行
     Case：第一次自由职业客户 @d:docs/cases/第一次自由职业客户
     Case：第一次被欠薪 @d:docs/cases/第一次被欠薪
     Case：第一次自己买保险 @d:docs/cases/第一次买保险
-  健康 @d:book/13-完整案例#健康
+  健康 @d:book/16-完整案例#健康
     Case：第一次去看心理科 @d:docs/cases/第一次看心理科
 
-14 操作手册
-  入学与毕业 @d:book/14-操作手册#入学与毕业
+17 操作手册
+  入学与毕业 @d:book/17-操作手册#入学与毕业
     Playbook：大学新生入学与第一个月 @d:docs/playbooks/大学新生入学与第一个月
     Playbook：本科毕业论文与毕业设计 @d:docs/playbooks/本科毕业论文与毕业设计
     Playbook：毕业去向与离校手续总清单 @d:docs/playbooks/毕业去向与离校手续总清单
@@ -819,22 +878,22 @@ TREE = """
     Playbook：学籍异常与学校事务申诉 @d:docs/playbooks/学籍异常与学校事务申诉
     Playbook：研究生入学第一个月 @d:docs/playbooks/研究生入学第一个月
     Playbook：家里第一个上大学 @d:docs/playbooks/家里第一个上大学
-  项目与开源 @d:book/14-操作手册#项目与开源
+  项目与开源 @d:book/17-操作手册#项目与开源
     Playbook：第一次做项目 @d:docs/playbooks/第一次做项目
     Playbook：把一项新技术学到「能用」 @d:docs/playbooks/第一次学新技术
     Playbook：第一次开源贡献 @d:docs/playbooks/第一次开源贡献
     Playbook：第一次参加 Hackathon @d:docs/playbooks/第一次参加 Hackathon
-  科研 @d:book/14-操作手册#科研
+  科研 @d:book/17-操作手册#科研
     Playbook：第一次做实验与记录 @d:docs/playbooks/第一次做实验
     Playbook：第一次写论文 @d:docs/playbooks/第一次写论文
     Playbook：第一次联系导师 @d:docs/playbooks/第一次联系导师
-  求职 @d:book/14-操作手册#求职
+  求职 @d:book/17-操作手册#求职
     Playbook：第一次找实习 @d:docs/playbooks/第一次找实习
     Playbook：第一次信息访谈 @d:docs/playbooks/第一次信息访谈
     Playbook：第一次技术面试 @d:docs/playbooks/第一次技术面试
     Playbook：第一次谈薪 @d:docs/playbooks/第一次谈薪
     Playbook：上岸后第一年 @d:docs/playbooks/上岸后第一年
-  考试与证书 @d:book/14-操作手册#考试与证书
+  考试与证书 @d:book/17-操作手册#考试与证书
     Playbook：第一次准备考公笔试 @d:docs/playbooks/第一次准备考公笔试
     Playbook：第一次准备考研 @d:docs/playbooks/第一次准备考研
     Playbook：第一次考四六级 @d:docs/playbooks/第一次考四六级
@@ -842,72 +901,13 @@ TREE = """
     Playbook：第一次填志愿 @d:docs/playbooks/第一次填志愿
     Playbook：第一次评估证书 @d:docs/playbooks/第一次评估证书
     Playbook：第一次考教师资格证 @d:docs/playbooks/第一次考教师资格证
-  资助申请 @d:book/14-操作手册#资助申请
+  资助申请 @d:book/17-操作手册#资助申请
     Playbook：第一次申请资助 @d:docs/playbooks/第一次申请资助
-  自由职业 @d:book/14-操作手册#自由职业
+  自由职业 @d:book/17-操作手册#自由职业
     Playbook：第一次接单 @d:docs/playbooks/第一次接单
-  合同与权益 @d:book/14-操作手册#合同与权益
+  合同与权益 @d:book/17-操作手册#合同与权益
     Playbook：第一次核对合同与社保 @d:docs/playbooks/第一次核对合同与社保
     Playbook：第一次处理劳动争议 @d:docs/playbooks/第一次处理劳动争议
 
-15 避坑
-  升学与留学
-    保录取、内部名额与包过 @e:trap-guaranteed-admission
-  求职与实习
-    收费实习与付费科研 @e:trap-fake-internships-and-paid-research
-  科研、竞赛与证书
-    科研 @e:trap-predatory-journals
-    竞赛 @e:trap-paid-competitions
-    证书与培训 @e:trap-certificate-hoarding
-  项目、创业与副业
-    项目与履历 @e:trap-collecting-courses-and-half-projects
-    创业与副业 @n:trap-startup-side-gig
-    把 AI 当替身 @e:trap-ai-shortcut
-  信息差与话术
-    信息差、机会焦虑与从众 @e:trap-information-asymmetry
-    只听得建议、拿不到资源 @e:trap-survivor-advice
-  钱、健康与法律
-    付费理财课与「带你投资」 @e:trap-money-course
-    体检套餐升级与「免费加项」 @e:trap-checkup-upsell
-    付费法律咨询与「包追回」 @e:trap-paid-legal-service
-16 钱与生活基本盘
-  拿到钱的第一年
-    第一份合同的薪资结构怎么读 @e:money-offer-pay-structure
-    第一个月的工资怎么分配 @e:money-first-salary-split
-    应急金该留多少 @e:money-emergency-fund
-    钱不知道去哪了怎么办 @e:money-spending-audit
-    租房的钱怎么算清楚 @e:money-rent-and-deposit
-  社保、公积金与税
-    社保到底保什么 @e:money-social-insurance
-    公积金怎么用 @e:money-housing-fund
-    个税与专项附加扣除怎么填 @e:money-tax-basics
-  保险与风险
-    该买与不该买的保险 @e:money-insurance-basics
-    负债与征信：先还哪一笔 @e:money-debt-and-credit
-    大额支出怎么决策 @e:money-big-purchase
-  家庭与共同财务
-    给家里的钱怎么安排 @e:money-supporting-family
-    借出去的钱与担保：怎么答应、怎么拒绝 @e:money-lending-and-guarantee
-    两个人一起管钱：共同生活的财务安排 @e:money-couple-finance
-17 身体与心理的可持续性
-  节奏与身体
-    长期高强度怎么不垮 @e:health-sustainable-pace
-    睡眠与久坐：能改的三件事 @e:health-sleep-and-sitting
-    精力怎么分配：一周精力预算 @e:health-energy-budget
-  运动与身体能力
-    怎么把运动变成习惯 @e:health-exercise-habit
-    体测与体育课：毕业与评优的硬条件 @e:health-fitness-test
-    运动损伤与恢复 @e:health-sports-injury
-  心理与求助 @d:book/17-身体与心理的可持续性
-    情绪持续不好时找谁 @e:health-mental-support
-    日常怎么维护心理状态 @e:health-mental-habits
-    第一次咨询或就诊：从预约到判断有没有用 @e:health-therapy-first-time
-  生病与照护自己 @d:book/17-身体与心理的可持续性
-    什么时候该去看医生，而不是再扛一周 @e:health-when-to-see-doctor
-    体检怎么选、医保怎么用 @e:health-checkup-and-insurance
-    长期用药与定期复查怎么安排 @e:health-chronic-care
-    看病的时间与钱怎么安排 @e:health-care-process
-  照护家人 @d:book/17-身体与心理的可持续性
-    照顾家人的同时怎么不把自己搭进去 @e:health-caregiver-load
 18 内容地图
 """

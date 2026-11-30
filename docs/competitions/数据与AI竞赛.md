@@ -3,7 +3,7 @@ id: doc-competition-ai-data
 title: 数据与 AI 竞赛
 type: doc
 order: 2
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 竞赛手册
 sub_order: 2

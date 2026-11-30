@@ -3,7 +3,7 @@ id: doc-learning-ai-and-entry-jobs
 title: AI 与入门岗位
 type: doc
 order: 843
-section: 10 专题手册
+section: 13 专题手册
 section_order: 100
 subsection: 学习与数字生活
 sub_order: 17
